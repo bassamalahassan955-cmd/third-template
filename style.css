@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav a{
+    color: #000000;
+}
+nav a:focus{
+    color: rgb(161, 138, 22);
+    border-bottom: 1px solid rgb(161, 138, 22);
+}
+.btn1{
+    background-color: orange;
+    padding: 10px;
+    border: 1px orange solid;
+    border-radius: 10px;
+    width: 180px;
+}
+#img1{
+    width: auto;
+    height: 650px;
+}
+.btn2{
+    border: 1px black solid;
+    padding: 10px;
+    border-radius: 10px;
+    width: auto;
+}
+section .btn2:active{
+    background-color: rgb(161, 138, 22);
+}
+.card{
+    margin: auto;
+}
+.img2{
+    width: 350px;
+    height: 350px;
+}
+#chefss{
+    display: flex;
+    justify-content: space-around;
+}
+.inp{
+    width: 600px;
+}
+@media(max-width:400px){
+    #chefss{
+        display: flex;
+        flex-direction: column;
+    }
+    .inp{
+        width: fit-content;
+    }
+}
